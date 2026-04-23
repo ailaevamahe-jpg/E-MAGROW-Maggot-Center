@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-primary: #1B3B2F;    /* Deep Artistic Green */
+  --color-cream: #FDF8EE;      /* Warm Cream Latar */
+  --color-fresh: #66BB6A;      /* Artistic Fresh Green */
+  --color-line: rgba(27, 59, 47, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-primary font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif italic;
+  }
+}
+
+.organic-card {
+  @apply bg-white rounded-[24px] p-6 border border-line shadow-[0_10px_30px_-10px_rgba(27,59,47,0.15)];
+}
+
+.organic-btn {
+  @apply bg-primary text-cream px-6 py-3 rounded-xl font-bold transition-all active:scale-95 hover:opacity-90;
+}
+
+.organic-btn-secondary {
+  @apply bg-fresh text-white px-6 py-3 rounded-xl font-bold transition-all active:scale-95 hover:opacity-90;
+}
+
+.indicator-pill {
+  @apply bg-fresh text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider;
+}
+
+.accent-line {
+  @apply h-0.5 bg-primary w-10 mb-4;
+}
+
+.nav-item-active {
+  @apply bg-white/10 text-white font-bold;
+}
+
+.nav-item-hover {
+  @apply hover:bg-white/5 text-white/70 hover:text-white transition-all;
+}
